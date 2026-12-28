@@ -48,3 +48,10 @@ Future Scope
 Project Status
 
 Simulation completed using Wokwi.
+## Simulation Screenshots
+
+### Circuit Diagram
+![Circuit](Screenshot%202026-12-28%20145723.png)
+
+### LCD Output
+![LCD Output](Screenshot%202026-12-28%20145743.png)
