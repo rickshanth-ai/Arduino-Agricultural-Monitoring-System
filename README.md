@@ -55,3 +55,14 @@ Simulation completed using Wokwi.
 
 ### LCD Output
 ![LCD Output](Screenshot%202026-12-28%20145743.png)
+## Live Simulation
+
+The project can be explored through the Wokwi online simulator.
+
+**[Click here to run the Arduino Agricultural Monitoring System](https://wokwi.com/projects/484641953167686657)**
+
+## Author
+
+Rickshanth M  
+B.E. Electronics and Communication Engineering  
+Jeppiaar Engineering College
